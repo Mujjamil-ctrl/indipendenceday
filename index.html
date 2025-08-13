@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>India's IT Achievements</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>India's IT Achievements</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Gallery</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+    <button class="toggle-btn" onclick="toggleDarkMode()">🌙 Toggle Dark</button>
+    <p class="subheading">Explore how India became a global digital powerhouse</p>
+  </header>
+
+  <section>
+    <div class="achievement">
+      <h2 onclick="toggleContent(this)">Global IT Services Hub</h2>
+      <div class="content">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/TCS_Logo.svg" alt="TCS Logo" />
+        <ul class="keypoints">
+          <li>Largest exporter of IT services</li>
+          <li>Top companies: TCS, Infosys, Wipro</li>
+          <li>Clients include Fortune 500 firms</li>
+        </ul>
+        <p>India’s IT industry leads the world in software services and consulting.</p>
+      </div>
+    </div>
+
+    <div class="achievement">
+      <h2 onclick="toggleContent(this)">Digital India Initiative</h2>
+      <div class="content">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Digital_India_logo.png" alt="Digital India Logo" />
+        <ul class="keypoints">
+          <li>Launched in 2015</li>
+          <li>Promotes digital literacy and access</li>
+          <li>Enables e-governance</li>
+        </ul>
+        <p>This initiative transformed India into a digitally empowered society.</p>
+      </div>
+    </div>
+
+    <!-- Add more achievements as needed -->
+  </section>
+
+  <div class="gallery">
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Digital_India_logo.png" alt="Digital India Logo">
+      <div class="caption">Digital India Initiative</div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Bangalore_Skyline.jpg" alt="Bengaluru Tech Hub">
+      <div class="caption">Bengaluru – India’s Silicon Valley</div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/UPI_logo.png" alt="UPI Payment System">
+      <div class="caption">UPI – Revolution in Digital Payments</div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Sundar_Pichai_WEF_2020.jpg" alt="Sundar Pichai">
+      <div class="caption">Sundar Pichai – Global Tech Leader</div>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Artificial_Intelligence_%26_Cybersecurity.jpg" alt="AI and Cybersecurity">
+      <div class="caption">AI & Cybersecurity Innovations</div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Created by Mujjamil | College Project</p>
+  </footer>
+
+  <script>
+    function toggleContent(element) {
+      const content = element.nextElementSibling;
+      content.style.display = content.style.display === "block" ? "none" : "block";
+    }
+
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark-mode');
+    }
+  </script>
+
+</body>
+</html>
